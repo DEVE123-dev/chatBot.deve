@@ -23,7 +23,8 @@ st.markdown("""
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="chatDEVE">
-    <link rel="manifest" href="/manifest.json">
+    <link rel="manifest" href="/.streamlit/static/manifest.json">
+    <link rel="apple-touch-icon" href="/.streamlit/static/icon-192.png">
 """, unsafe_allow_html=True)
 
 # Custom CSS for black and gold theme
